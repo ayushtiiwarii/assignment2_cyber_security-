@@ -1,0 +1,10 @@
+Return-Path: <helpdesk@kesaritextiIes.example>
+Received: from vps-4412.bulkhost.example (198.51.100.77) by mx.kesaritextiles.example; Mon, 12 Oct 2026 10:31:12 +0530
+Authentication-Results: spf=fail (198.51.100.77 not permitted); dkim=none; dmarc=fail (p=none)
+From: "IT Helpdesk" <helpdesk@kesaritextiIes.example>
+Reply-To: helpdesk.kesari@securemail-hub.example
+To: neha.verma@kesaritextiles.example
+Subject: Mailbox almost full - action required today
+Message-ID: <a81f22@vps-4412.bulkhost.example>
+X-Mailer: PHPMailer 6.5
+Link-in-body: https://kesari-login-secure.example/m365

@@ -1,0 +1,6 @@
+timestamp,txn_id,from_account,to_account,amount_inr,channel
+2026-10-15 15:40,RTGS-7781,Kesari Textiles,Sunrise Enterprises (CCB-0042),785000,RTGS
+2026-10-15 16:12,IMPS-4410,Sunrise Enterprises,Mule M2,300000,IMPS
+2026-10-15 16:14,IMPS-4411,Sunrise Enterprises,Mule M3,250000,IMPS
+2026-10-15 16:20,UPI-9921,Sunrise Enterprises,Mule M4,150000,UPI
+2026-10-15 16:45,ATM-3305,Sunrise Enterprises,Cash withdrawal,85000,ATM

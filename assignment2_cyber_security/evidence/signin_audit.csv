@@ -1,0 +1,6 @@
+timestamp,user,event,ip,country,detail
+2026-10-12 08:55:10,neha.verma,signin,192.0.2.15,IN,Chrome Windows (normal)
+2026-10-12 11:05:22,neha.verma,signin,203.0.113.90,RO,Firefox Linux
+2026-10-12 11:08:40,neha.verma,InboxRule,203.0.113.90,RO,Forward mail containing bank or invoice to outside address
+2026-10-13 14:20:00,neha.verma,signin,198.51.100.140,NL,Firefox Linux (300+ mails read over 13-14 Oct)
+2026-10-15 09:20:31,neha.verma,SendMail,198.51.100.140,NL,Re: Bharat Yarn invoice - revised bank details
